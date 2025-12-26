@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Analysis {
+  id        Int      @id @default(autoincrement())
+  content   String
+  summary   String
+  risks     String   
+  score     Int
+  createdAt DateTime @default(now())
+}
