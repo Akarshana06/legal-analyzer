@@ -1,0 +1,9 @@
+-- CreateTable
+CREATE TABLE "Analysis" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "content" TEXT NOT NULL,
+    "summary" TEXT NOT NULL,
+    "risks" TEXT NOT NULL,
+    "score" INTEGER NOT NULL,
+    "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
